@@ -7,7 +7,7 @@ from pymongo import MongoClient
 
 app = FastAPI(title="Student CRUD API")
 
-
+print("CRUD API started")
 # Update this connection string if your MongoDB server is running elsewhere.
 client = MongoClient("mongodb://localhost:27017/")
 db = client["school_db"]
